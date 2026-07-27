@@ -63,7 +63,7 @@ export default function Hero() {
         className="absolute inset-y-0 left-0 w-1/2 flex items-center justify-end"
       >
         <svg viewBox="0 0 200 400" className="h-[55vh] sm:h-[70vh] max-h-[560px]" preserveAspectRatio="xMaxYMid meet">
-          <path d="M200,20 A180,180 0 0,0 200,380 Z" fill="#3f6b4a" />
+          <path d="M200,20 A180,180 0 0,0 200,380 Z" fill="#6abf69" />
           <path d="M200,45 A155,155 0 0,0 200,355 Z" fill="#f4efe4" />
         </svg>
       </div>
@@ -74,17 +74,17 @@ export default function Hero() {
         className="absolute inset-y-0 right-0 w-1/2 flex items-center justify-start"
       >
         <svg viewBox="0 0 200 400" className="h-[55vh] sm:h-[70vh] max-h-[560px]" preserveAspectRatio="xMinYMid meet">
-          <path d="M0,20 A180,180 0 0,1 0,380 Z" fill="#3f6b4a" />
+          <path d="M0,20 A180,180 0 0,1 0,380 Z" fill="#6abf69" />
           <path d="M0,45 A155,155 0 0,1 0,355 Z" fill="#f4efe4" />
         </svg>
       </div>
 
       {/* copy */}
       <div className="relative z-10 text-center px-5 sm:px-6">
-        <p className="label-text text-forest/70 mb-4 sm:mb-5 text-[11px] sm:text-xs">
+        <p className="label-text text-forest mb-4 sm:mb-5 text-[11px] sm:text-xs font-bold tracking-widest" style={{textShadow: '0 0 12px #6abf6980', letterSpacing: '0.22em'}}>
           Rajkot, Gujarat &middot; Est. Fruit Parlor
         </p>
-        <h1 className="display-text text-forest text-4xl sm:text-6xl md:text-7xl font-medium leading-[1.08] tracking-tight">
+        <h1 className="display-text text-forest text-4xl sm:text-6xl md:text-7xl font-bold leading-[1.08] tracking-tight">
           The Fruit
           <br />
           <span className="italic text-pomegranate">Edit</span>
