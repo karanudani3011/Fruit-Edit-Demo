@@ -81,7 +81,7 @@ export default function Hero() {
 
       {/* copy */}
       <div className="relative z-10 text-center px-5 sm:px-6">
-        <p className="label-text text-forest mb-4 sm:mb-5 text-[11px] sm:text-xs font-bold tracking-widest" style={{textShadow: '0 0 12px #6abf6980', letterSpacing: '0.22em'}}>
+        <p className="label-text text-forest mb-4 sm:mb-5 text-[11px] sm:text-xs tracking-widest" style={{textShadow: '0 0 12px #6abf6980', letterSpacing: '0.22em'}}>
           Rajkot, Gujarat &middot; Est. Fruit Parlor
         </p>
         <h1 className="display-text text-forest text-4xl sm:text-6xl md:text-7xl font-bold leading-[1.08] tracking-tight">
