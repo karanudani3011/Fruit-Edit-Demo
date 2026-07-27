@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,400..600&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-beige: #f4efe4;
+  --color-beige-dark: #e9e0cd;
+  --color-forest: #1f3d2b;
+  --color-forest-light: #3f6b4a;
+  --color-pomegranate: #b23a2e;
+  --color-gold: #d9a441;
+  --color-ink: #24261f;
+
+  --font-display: "Fraunces", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Space Mono", monospace;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-beige);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    overflow-x: hidden;
+  }
+  ::selection { background-color: var(--color-forest); color: var(--color-beige); }
+  :focus-visible { outline: 2px solid var(--color-pomegranate); outline-offset: 3px; }
+}
+
+@layer utilities {
+  .label-text {
+    font-family: var(--font-label);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+  }
+  .display-text { font-family: var(--font-display); }
+  .stamp { border: 1.5px solid var(--color-forest); border-radius: 9999px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
